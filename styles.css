@@ -1,0 +1,113 @@
+ :root {
+     --bg: #0f1724;
+     --card: #0b1220;
+     --accent: #06b6d4;
+     --muted: #94a3b8
+ }
+
+ body {
+     font-family: system-ui, -apple-system, Segoe UI, Roboto;
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background: linear-gradient(180deg, #071023 0%, #07172a 100%);
+     color: #e6eef6;
+     margin: 0
+ }
+
+ .card {
+     background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+     padding: 28px;
+     border-radius: 12px;
+     box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6);
+     width: 360px
+ }
+
+ h1 {
+     margin: 0 0 8px;
+     font-size: 20px
+ }
+
+ .score {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 16px
+ }
+
+ .score .nums {
+     font-size: 28px;
+     font-weight: 700
+ }
+
+ .muted {
+     color: var(--muted);
+     font-size: 13px
+ }
+
+ .choices {
+     display: flex;
+     gap: 8px;
+     justify-content: space-between;
+     margin: 14px 0
+ }
+
+ .choice {
+     flex: 1;
+     padding: 12px;
+     border-radius: 8px;
+     background: #07142a;
+     border: 1px solid rgba(255, 255, 255, 0.03);
+     color: #e6eef6;
+     cursor: pointer;
+     text-align: center;
+     user-select: none
+ }
+
+ .choice:hover {
+     transform: translateY(-3px)
+ }
+
+ .result {
+     min-height: 48px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border-radius: 8px;
+     background: #052433;
+     color: #e6eef6;
+     margin-bottom: 12px
+ }
+
+ .small {
+     font-size: 13px
+ }
+
+ .controls {
+     display: flex;
+     gap: 8px
+ }
+
+ .btn {
+     flex: 1;
+     padding: 10px;
+     border-radius: 8px;
+     background: var(--accent);
+     border: none;
+     color: #042026;
+     cursor: pointer;
+     font-weight: 600
+ }
+
+ .btn.secondary {
+     background: #1f2937;
+     color: #e6eef6
+ }
+
+ footer {
+     margin-top: 12px;
+     text-align: center;
+     color: var(--muted);
+     font-size: 12px
+ }

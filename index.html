@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Rock Paper Scissors</title>
+    <style href="styles.css"></style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Rock • Paper • Scissors</h1>
+        <div class="score">
+            <div>
+                <div class="muted">You</div>
+                <div id="playerScore" class="nums">0</div>
+            </div>
+            <div style="text-align:center">
+                <div class="muted">Round</div>
+                <div id="round" class="small">0</div>
+            </div>
+            <div style="text-align:right">
+                <div class="muted">Computer</div>
+                <div id="computerScore" class="nums">0</div>
+            </div>
+        </div>
+
+        <div class="result" id="result">Choose your move</div>
+
+        <div class="choices">
+            <div class="choice" data-move="rock">🪨 Rock</div>
+            <div class="choice" data-move="paper">📄 Paper</div>
+            <div class="choice" data-move="scissors">✂️ Scissors</div>
+        </div>
+
+        <div class="controls">
+            <button id="reset" class="btn secondary">Reset</button>
+            <button id="auto" class="btn">Auto Play</button>
+        </div>
+
+        <footer>
+            Best of luck — first to 5 wins. Small, local game.
+        </footer>
+    </div>
+
+    <script src="app.js">
+
+    </script>
+</body>
+
+</html>
